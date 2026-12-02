@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120d16">
+  <title>The House</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="frame">
+    <section id="intro" class="screen">
+      <img class="logo-scene" src="assets/telainicial.png" alt="Tela inicial de The House">
+      <div class="intro-panel">
+        <h1>THE HOUSE</h1>
+        <p>Uma casa cheia de segredos espera por você.</p>
+        <button id="play">ENTRAR NA CASA</button>
+        <small>Versão web inicial — exploração e mecânicas estão em reconstrução.</small>
+      </div>
+    </section>
+    <section id="room" class="screen hidden">
+      <header><strong>THE HOUSE</strong><span id="room-name">A entrada</span></header>
+      <div class="scene">
+        <img id="scene-image" src="assets/cenario1.png" alt="Cenário da casa">
+        <div class="scene-caption" id="caption">A casa está silenciosa. Observe os arredores.</div>
+      </div>
+      <nav class="controls">
+        <button id="back">VOLTAR</button>
+        <button id="next">EXPLORAR</button>
+      </nav>
+      <p class="notice">Este pacote já inclui os arquivos de mídia extraídos. A lógica original (inventário, NPCs, enigmas e salvamento) ainda precisa ser portada do código Java para JavaScript.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
